@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Skills Schema",
+  "description": "Schema for skill demand analytics",
+  "type": "object",
+  "required": ["skill", "count", "percent", "category"],
+  "properties": {
+    "skill": {
+      "type": "string",
+      "description": "Name of the skill",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "count": {
+      "type": "integer",
+      "description": "Number of job postings mentioning this skill",
+      "minimum": 1
+    },
+    "percent": {
+      "type": "number",
+      "description": "Percentage of jobs mentioning this skill",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "category": {
+      "type": "string",
+      "description": "Skill category classification",
+      "enum": ["soft", "hard"]
+    },
+    "trend": {
+      "type": "string",
+      "description": "Skill demand trend",
+      "enum": ["up", "down", "stable"]
+    },
+    "related_skills": {
+      "type": "array",
+      "description": "Skills commonly mentioned together",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100
+      },
+      "uniqueItems": true
+    },
+    "industry_focus": {
+      "type": "array",
+      "description": "Industries where this skill is most in demand",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

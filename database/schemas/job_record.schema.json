@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Job Record Schema",
+  "description": "Schema for normalized job posting records",
+  "type": "object",
+  "required": ["company_name", "job_title", "location", "linkedin_url", "posted_date"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for the job record"
+    },
+    "company_name": {
+      "type": "string",
+      "description": "Name of the hiring company",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "job_title": {
+      "type": "string",
+      "description": "Original job title from posting",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "normalized_title": {
+      "type": "string",
+      "description": "Standardized job title after normalization",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "location": {
+      "type": "string",
+      "description": "Job location (city, country)",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "company_domain": {
+      "type": "string",
+      "description": "Company website domain",
+      "format": "hostname"
+    },
+    "linkedin_url": {
+      "type": "string",
+      "description": "LinkedIn job posting URL",
+      "format": "uri",
+      "pattern": "^https://www\\.linkedin\\.com/jobs/"
+    },
+    "posted_date": {
+      "type": "string",
+      "description": "Date when job was posted",
+      "format": "date-time"
+    },
+    "job_description": {
+      "type": "string",
+      "description": "Full job description text",
+      "minLength": 10
+    },
+    "skills_extracted": {
+      "type": "array",
+      "description": "List of skills identified in job description",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 50
+      },
+      "uniqueItems": true
+    },
+    "seniority_level": {
+      "type": "string",
+      "description": "Job seniority level",
+      "enum": ["Junior", "Mid", "Senior", "Manager", "Director", "VP", "C-Level", "Intern"]
+    },
+    "job_function": {
+      "type": "string",
+      "description": "Primary job function category",
+      "enum": ["Engineering", "Sales", "Marketing", "Finance", "HR", "Operations", "Customer Service", "Management", "Other"]
+    },
+    "created_at": {
+      "type": "string",
+      "description": "Record creation timestamp",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "description": "Record last update timestamp",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": false
+}

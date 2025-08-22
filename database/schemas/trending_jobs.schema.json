@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Trending Jobs Schema",
+  "description": "Schema for trending job titles analytics",
+  "type": "object",
+  "required": ["title", "count", "percent"],
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Normalized job title",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "count": {
+      "type": "integer",
+      "description": "Number of job postings with this title",
+      "minimum": 1
+    },
+    "percent": {
+      "type": "number",
+      "description": "Percentage of total job postings",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "growth_rate": {
+      "type": "number",
+      "description": "Month-over-month growth rate",
+      "minimum": -100
+    },
+    "avg_salary_range": {
+      "type": "string",
+      "description": "Average salary range for this role",
+      "pattern": "^\\$?[0-9,]+ - \\$?[0-9,]+$"
+    },
+    "top_companies": {
+      "type": "array",
+      "description": "Companies hiring most for this role",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "maxItems": 10
+    },
+    "required_skills": {
+      "type": "array",
+      "description": "Most commonly required skills for this role",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 100
+      },
+      "maxItems": 20
+    },
+    "experience_level": {
+      "type": "string",
+      "description": "Typical experience level for this role",
+      "enum": ["Entry", "Mid", "Senior", "Executive"]
+    }
+  },
+  "additionalProperties": false
+}

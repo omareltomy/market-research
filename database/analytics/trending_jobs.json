@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Engineer",
+    "count": 38,
+    "percent": 6.5
+  },
+  {
+    "title": "Senior Sales Specialist",
+    "count": 14,
+    "percent": 2.4
+  },
+  {
+    "title": "Manager Engineer",
+    "count": 13,
+    "percent": 2.2
+  },
+  {
+    "title": "Customer Service Representative",
+    "count": 12,
+    "percent": 2.1
+  },
+  {
+    "title": "Sales Representative",
+    "count": 12,
+    "percent": 2.1
+  },
+  {
+    "title": "Manager Sales",
+    "count": 11,
+    "percent": 1.9
+  },
+  {
+    "title": "Junior Sales",
+    "count": 9,
+    "percent": 1.5
+  },
+  {
+    "title": "Senior Engineer",
+    "count": 6,
+    "percent": 1.0
+  },
+  {
+    "title": "Manager Relationship Manager",
+    "count": 6,
+    "percent": 1.0
+  },
+  {
+    "title": "Director Engineer",
+    "count": 6,
+    "percent": 1.0
+  },
+  {
+    "title": "Vice President Engineer",
+    "count": 6,
+    "percent": 1.0
+  },
+  {
+    "title": "Maintenance Recruitment Drive",
+    "count": 6,
+    "percent": 1.0
+  },
+  {
+    "title": "Intern Finance Specialist",
+    "count": 5,
+    "percent": 0.9
+  },
+  {
+    "title": "Vice President Product Manager",
+    "count": 5,
+    "percent": 0.9
+  },
+  {
+    "title": "Junior Assistant Vice President",
+    "count": 5,
+    "percent": 0.9
+  },
+  {
+    "title": "Vice President Finance Specialist",
+    "count": 5,
+    "percent": 0.9
+  },
+  {
+    "title": "Senior Finance Specialist",
+    "count": 5,
+    "percent": 0.9
+  },
+  {
+    "title": "Finance Specialist",
+    "count": 5,
+    "percent": 0.9
+  },
+  {
+    "title": "Senior Mada National Leaders",
+    "count": 5,
+    "percent": 0.9
+  },
+  {
+    "title": "Manager Customer Service Representative",
+    "count": 4,
+    "percent": 0.7
+  }
+]

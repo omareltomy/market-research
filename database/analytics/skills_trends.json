@@ -1,0 +1,698 @@
+[
+  {
+    "skill": "communication",
+    "count": 271,
+    "percent": 46.64,
+    "category": "soft"
+  },
+  {
+    "skill": "compliance",
+    "count": 265,
+    "percent": 45.61,
+    "category": "hard"
+  },
+  {
+    "skill": "operations",
+    "count": 242,
+    "percent": 41.65,
+    "category": "hard"
+  },
+  {
+    "skill": "sales",
+    "count": 220,
+    "percent": 37.87,
+    "category": "soft"
+  },
+  {
+    "skill": "training",
+    "count": 210,
+    "percent": 36.14,
+    "category": "soft"
+  },
+  {
+    "skill": "strategy",
+    "count": 198,
+    "percent": 34.08,
+    "category": "soft"
+  },
+  {
+    "skill": "finance",
+    "count": 195,
+    "percent": 33.56,
+    "category": "hard"
+  },
+  {
+    "skill": "marketing",
+    "count": 190,
+    "percent": 32.7,
+    "category": "hard"
+  },
+  {
+    "skill": "risk",
+    "count": 189,
+    "percent": 32.53,
+    "category": "hard"
+  },
+  {
+    "skill": "reporting",
+    "count": 154,
+    "percent": 26.51,
+    "category": "hard"
+  },
+  {
+    "skill": "regulatory",
+    "count": 151,
+    "percent": 25.99,
+    "category": "hard"
+  },
+  {
+    "skill": "documentation",
+    "count": 147,
+    "percent": 25.3,
+    "category": "hard"
+  },
+  {
+    "skill": "excel",
+    "count": 139,
+    "percent": 23.92,
+    "category": "hard"
+  },
+  {
+    "skill": "customer service",
+    "count": 127,
+    "percent": 21.86,
+    "category": "soft"
+  },
+  {
+    "skill": "leadership",
+    "count": 127,
+    "percent": 21.86,
+    "category": "soft"
+  },
+  {
+    "skill": "planning",
+    "count": 125,
+    "percent": 21.51,
+    "category": "soft"
+  },
+  {
+    "skill": "analytical",
+    "count": 111,
+    "percent": 19.1,
+    "category": "soft"
+  },
+  {
+    "skill": "legal",
+    "count": 98,
+    "percent": 16.87,
+    "category": "hard"
+  },
+  {
+    "skill": "maintenance",
+    "count": 96,
+    "percent": 16.52,
+    "category": "hard"
+  },
+  {
+    "skill": "audit",
+    "count": 86,
+    "percent": 14.8,
+    "category": "hard"
+  },
+  {
+    "skill": "design",
+    "count": 86,
+    "percent": 14.8,
+    "category": "hard"
+  },
+  {
+    "skill": "arabic",
+    "count": 74,
+    "percent": 12.74,
+    "category": "hard"
+  },
+  {
+    "skill": "engineering",
+    "count": 71,
+    "percent": 12.22,
+    "category": "hard"
+  },
+  {
+    "skill": "security",
+    "count": 70,
+    "percent": 12.05,
+    "category": "hard"
+  },
+  {
+    "skill": "crm",
+    "count": 58,
+    "percent": 9.98,
+    "category": "hard"
+  },
+  {
+    "skill": "negotiation",
+    "count": 57,
+    "percent": 9.81,
+    "category": "soft"
+  },
+  {
+    "skill": "presentation",
+    "count": 56,
+    "percent": 9.64,
+    "category": "soft"
+  },
+  {
+    "skill": "accounting",
+    "count": 55,
+    "percent": 9.47,
+    "category": "hard"
+  },
+  {
+    "skill": "coaching",
+    "count": 55,
+    "percent": 9.47,
+    "category": "soft"
+  },
+  {
+    "skill": "project management",
+    "count": 52,
+    "percent": 8.95,
+    "category": "hard"
+  },
+  {
+    "skill": "microsoft office",
+    "count": 51,
+    "percent": 8.78,
+    "category": "hard"
+  },
+  {
+    "skill": "onboarding",
+    "count": 49,
+    "percent": 8.43,
+    "category": "soft"
+  },
+  {
+    "skill": "automation",
+    "count": 45,
+    "percent": 7.75,
+    "category": "hard"
+  },
+  {
+    "skill": "problem solving",
+    "count": 44,
+    "percent": 7.57,
+    "category": "soft"
+  },
+  {
+    "skill": "testing",
+    "count": 42,
+    "percent": 7.23,
+    "category": "hard"
+  },
+  {
+    "skill": "hr",
+    "count": 36,
+    "percent": 6.2,
+    "category": "hard"
+  },
+  {
+    "skill": "budgeting",
+    "count": 35,
+    "percent": 6.02,
+    "category": "hard"
+  },
+  {
+    "skill": "stakeholder management",
+    "count": 34,
+    "percent": 5.85,
+    "category": "soft"
+  },
+  {
+    "skill": "supply chain",
+    "count": 32,
+    "percent": 5.51,
+    "category": "hard"
+  },
+  {
+    "skill": "aviation",
+    "count": 31,
+    "percent": 5.34,
+    "category": "hard"
+  },
+  {
+    "skill": "customer focus",
+    "count": 28,
+    "percent": 4.82,
+    "category": "soft"
+  },
+  {
+    "skill": "business development",
+    "count": 28,
+    "percent": 4.82,
+    "category": "soft"
+  },
+  {
+    "skill": "networking",
+    "count": 27,
+    "percent": 4.65,
+    "category": "soft"
+  },
+  {
+    "skill": "writing",
+    "count": 27,
+    "percent": 4.65,
+    "category": "hard"
+  },
+  {
+    "skill": "recruitment",
+    "count": 27,
+    "percent": 4.65,
+    "category": "hard"
+  },
+  {
+    "skill": "integration",
+    "count": 26,
+    "percent": 4.48,
+    "category": "hard"
+  },
+  {
+    "skill": "forecasting",
+    "count": 26,
+    "percent": 4.48,
+    "category": "hard"
+  },
+  {
+    "skill": "performance management",
+    "count": 25,
+    "percent": 4.3,
+    "category": "hard"
+  },
+  {
+    "skill": "agile",
+    "count": 25,
+    "percent": 4.3,
+    "category": "hard"
+  },
+  {
+    "skill": "cloud",
+    "count": 23,
+    "percent": 3.96,
+    "category": "hard"
+  },
+  {
+    "skill": "database",
+    "count": 22,
+    "percent": 3.79,
+    "category": "hard"
+  },
+  {
+    "skill": "logistics",
+    "count": 20,
+    "percent": 3.44,
+    "category": "hard"
+  },
+  {
+    "skill": "civil",
+    "count": 19,
+    "percent": 3.27,
+    "category": "hard"
+  },
+  {
+    "skill": "powerpoint",
+    "count": 19,
+    "percent": 3.27,
+    "category": "hard"
+  },
+  {
+    "skill": "erp",
+    "count": 17,
+    "percent": 2.93,
+    "category": "hard"
+  },
+  {
+    "skill": "oracle",
+    "count": 17,
+    "percent": 2.93,
+    "category": "hard"
+  },
+  {
+    "skill": "teamwork",
+    "count": 16,
+    "percent": 2.75,
+    "category": "soft"
+  },
+  {
+    "skill": "mentoring",
+    "count": 16,
+    "percent": 2.75,
+    "category": "soft"
+  },
+  {
+    "skill": "data analysis",
+    "count": 16,
+    "percent": 2.75,
+    "category": "hard"
+  },
+  {
+    "skill": "sap",
+    "count": 15,
+    "percent": 2.58,
+    "category": "hard"
+  },
+  {
+    "skill": "digital marketing",
+    "count": 14,
+    "percent": 2.41,
+    "category": "hard"
+  },
+  {
+    "skill": "employee engagement",
+    "count": 13,
+    "percent": 2.24,
+    "category": "soft"
+  },
+  {
+    "skill": "quality assurance",
+    "count": 13,
+    "percent": 2.24,
+    "category": "hard"
+  },
+  {
+    "skill": "word",
+    "count": 13,
+    "percent": 2.24,
+    "category": "hard"
+  },
+  {
+    "skill": "e-learning",
+    "count": 12,
+    "percent": 2.07,
+    "category": "hard"
+  },
+  {
+    "skill": "branding",
+    "count": 11,
+    "percent": 1.89,
+    "category": "hard"
+  },
+  {
+    "skill": "ai",
+    "count": 11,
+    "percent": 1.89,
+    "category": "hard"
+  },
+  {
+    "skill": "mechanical",
+    "count": 10,
+    "percent": 1.72,
+    "category": "hard"
+  },
+  {
+    "skill": "qa",
+    "count": 9,
+    "percent": 1.55,
+    "category": "hard"
+  },
+  {
+    "skill": "french",
+    "count": 9,
+    "percent": 1.55,
+    "category": "hard"
+  },
+  {
+    "skill": "api",
+    "count": 8,
+    "percent": 1.38,
+    "category": "hard"
+  },
+  {
+    "skill": "facilitation",
+    "count": 7,
+    "percent": 1.2,
+    "category": "soft"
+  },
+  {
+    "skill": "adobe",
+    "count": 7,
+    "percent": 1.2,
+    "category": "hard"
+  },
+  {
+    "skill": "jira",
+    "count": 7,
+    "percent": 1.2,
+    "category": "hard"
+  },
+  {
+    "skill": "python",
+    "count": 7,
+    "percent": 1.2,
+    "category": "hard"
+  },
+  {
+    "skill": "content creation",
+    "count": 7,
+    "percent": 1.2,
+    "category": "hard"
+  },
+  {
+    "skill": "talent acquisition",
+    "count": 7,
+    "percent": 1.2,
+    "category": "hard"
+  },
+  {
+    "skill": "rest",
+    "count": 6,
+    "percent": 1.03,
+    "category": "hard"
+  },
+  {
+    "skill": "react",
+    "count": 5,
+    "percent": 0.86,
+    "category": "hard"
+  },
+  {
+    "skill": "azure",
+    "count": 5,
+    "percent": 0.86,
+    "category": "hard"
+  },
+  {
+    "skill": "bilingual",
+    "count": 5,
+    "percent": 0.86,
+    "category": "hard"
+  },
+  {
+    "skill": "sql",
+    "count": 5,
+    "percent": 0.86,
+    "category": "hard"
+  },
+  {
+    "skill": "devops",
+    "count": 5,
+    "percent": 0.86,
+    "category": "hard"
+  },
+  {
+    "skill": "photoshop",
+    "count": 5,
+    "percent": 0.86,
+    "category": "hard"
+  },
+  {
+    "skill": "scrum",
+    "count": 4,
+    "percent": 0.69,
+    "category": "hard"
+  },
+  {
+    "skill": "illustrator",
+    "count": 4,
+    "percent": 0.69,
+    "category": "hard"
+  },
+  {
+    "skill": "windows",
+    "count": 4,
+    "percent": 0.69,
+    "category": "hard"
+  },
+  {
+    "skill": "aws",
+    "count": 4,
+    "percent": 0.69,
+    "category": "hard"
+  },
+  {
+    "skill": "ci/cd",
+    "count": 4,
+    "percent": 0.69,
+    "category": "hard"
+  },
+  {
+    "skill": "electrical",
+    "count": 3,
+    "percent": 0.52,
+    "category": "hard"
+  },
+  {
+    "skill": "java",
+    "count": 3,
+    "percent": 0.52,
+    "category": "hard"
+  },
+  {
+    "skill": "node",
+    "count": 3,
+    "percent": 0.52,
+    "category": "hard"
+  },
+  {
+    "skill": "editing",
+    "count": 3,
+    "percent": 0.52,
+    "category": "hard"
+  },
+  {
+    "skill": "linux",
+    "count": 2,
+    "percent": 0.34,
+    "category": "hard"
+  },
+  {
+    "skill": "scripting",
+    "count": 2,
+    "percent": 0.34,
+    "category": "hard"
+  },
+  {
+    "skill": "confluence",
+    "count": 2,
+    "percent": 0.34,
+    "category": "hard"
+  },
+  {
+    "skill": "javascript",
+    "count": 2,
+    "percent": 0.34,
+    "category": "hard"
+  },
+  {
+    "skill": "translation",
+    "count": 2,
+    "percent": 0.34,
+    "category": "hard"
+  },
+  {
+    "skill": "docker",
+    "count": 2,
+    "percent": 0.34,
+    "category": "hard"
+  },
+  {
+    "skill": "google cloud",
+    "count": 2,
+    "percent": 0.34,
+    "category": "hard"
+  },
+  {
+    "skill": "kubernetes",
+    "count": 2,
+    "percent": 0.34,
+    "category": "hard"
+  },
+  {
+    "skill": "version control",
+    "count": 2,
+    "percent": 0.34,
+    "category": "hard"
+  },
+  {
+    "skill": "qc",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "public speaking",
+    "count": 1,
+    "percent": 0.17,
+    "category": "soft"
+  },
+  {
+    "skill": "git",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "machine learning",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "multilingual",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "graphql",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "angular",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "typescript",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "html",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "proofreading",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "macos",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "bash",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "instructional design",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  },
+  {
+    "skill": "video production",
+    "count": 1,
+    "percent": 0.17,
+    "category": "hard"
+  }
+]
